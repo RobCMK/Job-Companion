@@ -1,0 +1,27 @@
+name: "Ergonomia e accessibilità"
+description: "Segnala un riscontro relativo al prototipo Job Companion."
+title: "[Ergonomia e accessibilità] "
+labels: ["ergonomia-accessibilita"]
+body:
+  - type: markdown
+    attributes:
+      value: "Questa segnalazione è pubblica. Usa dati fittizi e non includere nominativi, recapiti, diagnosi, dati sanitari, archivi dell’app o schermate non ripulite."
+  - type: input
+    id: versione
+    attributes:
+      label: Versione di Job Companion
+      placeholder: "0.6.1"
+    validations:
+      required: true
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Versione Android e modello (facoltativo)
+      placeholder: "Android 15, modello se pertinente"
+  - type: textarea
+    id: dettaglio
+    attributes:
+      label: "Cosa è successo e come riprodurlo"
+      description: "Indica i passaggi e il risultato atteso."
+    validations:
+      required: true

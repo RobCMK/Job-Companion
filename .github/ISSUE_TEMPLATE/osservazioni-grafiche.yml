@@ -1,0 +1,27 @@
+name: "Osservazioni grafiche"
+description: "Segnala un riscontro relativo al prototipo Job Companion."
+title: "[Osservazioni grafiche] "
+labels: ["osservazioni-grafiche"]
+body:
+  - type: markdown
+    attributes:
+      value: "Questa segnalazione è pubblica. Usa dati fittizi e non includere nominativi, recapiti, diagnosi, dati sanitari, archivi dell’app o schermate non ripulite."
+  - type: input
+    id: versione
+    attributes:
+      label: Versione di Job Companion
+      placeholder: "0.6.1"
+    validations:
+      required: true
+  - type: input
+    id: dispositivo
+    attributes:
+      label: Versione Android e modello (facoltativo)
+      placeholder: "Android 15, modello se pertinente"
+  - type: textarea
+    id: dettaglio
+    attributes:
+      label: "Cosa hai notato e cosa proporresti"
+      description: "Descrivi una situazione concreta con un esempio."
+    validations:
+      required: true
